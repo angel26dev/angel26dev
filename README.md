@@ -1,16 +1,32 @@
-## Hi there 👋
+# ¡Hola! Soy Ángel González 👋
 
-<!--
-**angel26dev/angel26dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mí
 
-Here are some ideas to get you started:
+Soy un profesional con experiencia en gastronomía que actualmente está construyendo una carrera en el área tecnológica.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me apasiona aprender, resolver problemas y desarrollar proyectos que tengan utilidad en el mundo real.
+
+## Actualmente
+
+🌱 Aprendiendo Desarrollo de Software
+
+💻 Construyendo proyectos con Python
+
+🚀 Interesado en Automatización, Inteligencia Artificial y Desarrollo Web
+
+## Tecnologías que aprenderé
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- SQL
+
+## Objetivo
+
+Conseguir mi primera oportunidad como desarrollador y seguir creciendo profesionalmente.
+
+📫 Contacto:
+angel26lst@gmail.com
